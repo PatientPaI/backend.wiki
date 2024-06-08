@@ -29,3 +29,9 @@
 | **main**   | 🏷 항상 배포 가능한 상태 유지 <br> 🚫 직접 커밋 금지 <br> ✅ Pull Request 통해 병합                                                           |
 | **feat**   | 🌿 새로운 기능, 버그 수정, 문서 업데이트 시 main에서 분기 <br> 📛 명확한 브랜치 이름 사용 (`feat/implement-logging`, `feat/user-authentication`)                 |
 | **hotfix** | 🛠 긴급한 버그 수정 시 main에서 분기 <br> 📛 명확한 브랜치 이름 사용 (`hotfix/fix-search-filter`, `hotfix/patch-security-issue`)                         |
+
+## 🔀 Git Merge 전략
+> [!CAUTION]
+> feat 브랜치에서 main 브랜치로 병합할 때에는 모든 기능이 온전히 작동하는 것을 확인한 후 머지하도록 합니다.
+
+- **feat/hotfix → main:** Squash & Merge
