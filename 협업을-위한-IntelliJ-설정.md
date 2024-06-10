@@ -17,3 +17,13 @@
 2. `Ensure every saved file ends with a line break`를 체크합니다.
 
 ![image](https://github.com/goaheadgogo/backend/assets/8318212/05388591-9057-4986-a536-286fa3bc7fae)
+
+## 추가: IntelliJ에 CheckStyle-IDEA 플러그인 설치하기
+1. [이곳](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) 혹은 `Settings(Ctrl+Alt+S) > Plugins`에서 `CheckStyle-IDEA`를 설치할 수 있습니다.
+2. `Tools > Checkstyle`에 들어가서 `+` 버튼을 누른 뒤 `Use a local Checkstyle file`을 누르고 `.github/custom_google_checks.xml`을 선택합니다.
+
+![image](https://github.com/goaheadgogo/backend/assets/8318212/4ade0612-9457-4f42-b2de-372eb50ca540)
+
+3. 새로 추가한 설정 파일을 체크하고 `OK`를 눌러 적용합니다.
+
+![image](https://github.com/goaheadgogo/backend/assets/8318212/74d48aeb-ee5d-453f-b4db-8783358d971c)
