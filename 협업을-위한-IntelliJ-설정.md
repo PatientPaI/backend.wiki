@@ -18,7 +18,7 @@
 
 ![image](https://github.com/goaheadgogo/backend/assets/8318212/05388591-9057-4986-a536-286fa3bc7fae)
 
-## 💻 추가: IntelliJ에 CheckStyle-IDEA 플러그인 설치하기
+## 💻 선택사항: IntelliJ에 CheckStyle-IDEA 플러그인 설치하기
 > [!NOTE]
 > 이 플러그인을 통해 IDEA 내에서 Checkstyle을 사용하여 Java 파일을 실시간으로 또는 필요에 따라 스캔할 수 있습니다. 
 > 
